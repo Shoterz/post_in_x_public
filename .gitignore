@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Swift and Xcode
+.build/
+app/.build/
+app/.swiftpm/
+**/xcuserdata/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local credentials and browser state
+.env
+.env.*
+!.env.example
+browser-profile/
+
+# Personal voice data
+voice/examples_master.jsonl
+
+# Downloaded build assets and logs
+app/build_assets/
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
